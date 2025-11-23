@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
@@ -11,6 +12,11 @@ import { useCurrentVersion } from '@site/src/hooks/use-current-version'
 
 export function SectionInterop() {
   const currentVersion = useCurrentVersion()
+  const title = translate({ id: 'home.interop.title', message: 'Future-Proof Interoperability' })
+  const description = translate({
+    id: 'home.interop.description',
+    message: 'Develop smart contracts that seamlessly integrate across Polkadot, Kusama, and Substrate.',
+  })
 
   return (
     <section className="relative flex flex-col items-center justify-center w-full overflow-hidden section-interop md:h-[820px]">
@@ -27,8 +33,8 @@ export function SectionInterop() {
               textWrapper: 'items-center',
             }}
             variant="center"
-            title="Future-Proof Interoperability"
-            description="Develop smart contracts that seamlessly integrate across Polkadot, Kusama, and Substrate."
+            title={title}
+            description={description}
             level="h2"
             cta={
               <div className="flex flex-row gap-4 pointer-events-auto">
@@ -38,7 +44,7 @@ export function SectionInterop() {
                     size="lg"
                     className="!transition-all duration-300 hover:scale-105 hover:-rotate-1"
                   >
-                    Read the docs
+                    <Translate id="home.interop.readDocs">Read the docs</Translate>
                   </Button>
                 </Link>
               </div>

@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
@@ -12,6 +13,12 @@ import { BubbleContainer } from '../bubblecontainer'
 import { RiveAnimation } from '../rive-animation'
 
 export function SectionRisc() {
+  const title = translate({ id: 'home.risc.title', message: 'PolkaVM for Max Efficiency' })
+  const description = translate({
+    id: 'home.risc.description',
+    message: 'Get blazing fast execution and lower gas costs with PolkaVM RISC-V engine.',
+  })
+
   return (
     <section
       className="relative flex flex-col items-center pt-28 lg:pt-0 justify-center section-risc lg:h-[800px]"
@@ -30,8 +37,8 @@ export function SectionRisc() {
               textWrapper: '!ml-8',
             }}
             variant="right"
-            title="PolkaVM for Max Efficiency"
-            description="Get blazing fast execution and lower gas costs with PolkaVM RISC-V engine."
+            title={title}
+            description={description}
             level="h2"
             cta={
               <div className="flex flex-col justify-center gap-4 lg:justify-start md:flex-row md:gap-4">
@@ -40,7 +47,7 @@ export function SectionRisc() {
                   className="hover:scale-105 hover:-rotate-1 !transition-all duration-300"
                 >
                   <Button size="lg" variant="secondary">
-                    Explore PolkaVM
+                    <Translate id="home.risc.cta">Explore PolkaVM</Translate>
                   </Button>
                 </Link>
               </div>

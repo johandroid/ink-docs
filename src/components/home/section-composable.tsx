@@ -1,6 +1,7 @@
 import React from 'react'
 
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
@@ -14,6 +15,11 @@ import Fish3 from '@site/static/img/fishes/Fish-13.svg'
 
 export function SectionComposable() {
   const currentVersion = useCurrentVersion()
+  const title = translate({ id: 'home.composable.title', message: 'Composable by Design' })
+  const description = translate({
+    id: 'home.composable.description',
+    message: 'Learn how to build faster with reusable, modular smart contract components.',
+  })
 
   return (
     <section
@@ -35,8 +41,8 @@ export function SectionComposable() {
               media: 'flex flex-col items-center justify-center',
             }}
             variant="left"
-            title="Composable by Design"
-            description="Learn how to build faster with reusable, modular smart contract components."
+            title={title}
+            description={description}
             level="h2"
             cta={
               <div className="flex flex-col justify-center gap-4 lg:justify-start md:flex-row md:gap-4">
@@ -45,7 +51,7 @@ export function SectionComposable() {
                   className="hover:scale-105 hover:-rotate-1 !transition-all duration-300"
                 >
                   <Button size="lg" variant="secondary">
-                    Access the docs
+                    <Translate id="home.composable.docs">Access the docs</Translate>
                   </Button>
                 </Link>
               </div>
