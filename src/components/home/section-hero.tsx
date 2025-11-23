@@ -10,6 +10,7 @@ import { RiveAnimation } from '../rive-animation'
 import { Alignment, Layout } from '@rive-app/react-canvas'
 
 import { useCurrentVersion } from '@site/src/hooks/use-current-version'
+import { LocaleToggleButton } from '../locale-toggle'
 
 export function SectionHero() {
   const currentVersion = useCurrentVersion()
@@ -57,6 +58,8 @@ export function SectionHero() {
                   <Translate id="home.hero.viewTutorials">View tutorials</Translate>
                 </Button>
               </Link>
+
+              <LocaleToggleButton className="flex-1 lg:flex-none" />
             </div>
           }
           media={

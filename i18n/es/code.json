@@ -22,5 +22,7 @@
   "home.risc.cta": "Explorar PolkaVM",
   "home.composable.title": "Diseñado para ser componible",
   "home.composable.description": "Aprende a crear más rápido con componentes de contratos inteligentes reutilizables y modulares.",
-  "home.composable.docs": "Acceder a la documentación"
+  "home.composable.docs": "Acceder a la documentación",
+  "language.toggle.toEnglish": "Cambiar a inglés",
+  "language.toggle.toSpanish": "Cambiar a español"
 }
