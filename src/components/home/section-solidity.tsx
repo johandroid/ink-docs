@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
@@ -14,6 +15,14 @@ import { BubbleContainer } from '../bubblecontainer'
 import { RiveAnimation } from '../rive-animation'
 
 export function SectionSolidity() {
+  const notice = translate({ id: 'home.solidity.notice', message: 'NEW FEATURE' })
+  const title = translate({ id: 'home.solidity.title', message: 'Solidity + MetaMask Compatible' })
+  const description = translate({
+    id: 'home.solidity.description',
+    message:
+      'ink! offers native compatibility with Solidity contracts and tooling such as MetaMask, out of the box! By bridging these ecosystems, you can combine the security and performance benefits of Rust with Solidity’s extensive developer community and tooling.',
+  })
+
   return (
     <section
       className="relative flex flex-col items-center justify-center section-solidity lg:h-[800px] overflow-hidden"
@@ -43,14 +52,11 @@ export function SectionSolidity() {
             notice={
               <span className="flex flex-row items-center gap-2 !text-[#ffc249] justify-center lg:justify-start pointer-events-auto">
                 <MagicWand size={16} weight="fill" className="inline animate-flip" />
-                <AnimatedText text="NEW FEATURE" element="span" className="text-[16px] font-[600]" />
+                <AnimatedText text={notice} element="span" className="text-[16px] font-[600]" />
               </span>
             }
-            title="Solidity + MetaMask Compatible"
-            description="ink! offers native compatibility with Solidity contracts and tooling
-            such as MetaMask, out of the box! By bridging these ecosystems, you can combine the
-            security and performance benefits of Rust with Solidity’s extensive developer community
-            and tooling."
+            title={title}
+            description={description}
             level="h2"
             cta={
               <div className="flex flex-col justify-center gap-4 lg:justify-start md:flex-row md:gap-4">
@@ -59,7 +65,7 @@ export function SectionSolidity() {
                   className="hover:scale-105 hover:-rotate-1 !transition-all duration-300"
                 >
                   <Button size="lg" variant="secondary">
-                    Learn more
+                    <Translate id="home.solidity.learnMore">Learn more</Translate>
                   </Button>
                 </Link>
               </div>

@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
@@ -8,6 +9,12 @@ import { BubbleContainer } from '../bubblecontainer'
 import { RiveAnimation } from '../rive-animation'
 
 export function SectionRust() {
+  const title = translate({ id: 'home.rust.title', message: 'Get Rust-Powered Protection Built-in' })
+  const description = translate({
+    id: 'home.rust.description',
+    message: "Deploy smart contracts with built-in safety guarantees from the world's most secure programming language.",
+  })
+
   return (
     <section
       className="relative flex flex-col items-center justify-center section-rust lg:h-[800px]"
@@ -20,8 +27,8 @@ export function SectionRust() {
         <BubbleContainer>
           <MainCta
             variant="right"
-            title="Get Rust-Powered Protection Built-in"
-            description="Deploy smart contracts with built-in safety guarantees from the world's most secure programming language."
+            title={title}
+            description={description}
             level="h2"
             cta={
               <div className="flex flex-col justify-center gap-4 lg:justify-start md:flex-row md:gap-4">
@@ -30,7 +37,7 @@ export function SectionRust() {
                   className="hover:scale-105 hover:-rotate-1 !transition-all duration-300"
                 >
                   <Button size="lg" variant="secondary">
-                    See ink! examples
+                    <Translate id="home.rust.examples">See ink! examples</Translate>
                   </Button>
                 </Link>
               </div>

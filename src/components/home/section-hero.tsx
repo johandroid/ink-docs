@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from 'motion/react'
 import Link from '@docusaurus/Link'
+import Translate, { translate } from '@docusaurus/Translate'
 import { Button } from '../ui/button'
 import { MainCta } from './main-cta'
 import { Star } from '@phosphor-icons/react'
@@ -9,9 +10,16 @@ import { RiveAnimation } from '../rive-animation'
 import { Alignment, Layout } from '@rive-app/react-canvas'
 
 import { useCurrentVersion } from '@site/src/hooks/use-current-version'
+import { LocaleToggleButton } from '../locale-toggle'
 
 export function SectionHero() {
   const currentVersion = useCurrentVersion()
+  const starNotice = translate({ id: 'home.hero.notice', message: '1.4K+ stars on GitHub!' })
+  const title = translate({ id: 'home.hero.title', message: 'Build Rust-Based Smart Contracts' })
+  const description = translate({
+    id: 'home.hero.description',
+    message: 'Build, test, and deploy smart contracts with ink!',
+  })
 
   return (
     <section className="relative flex flex-col lg:h-[710px] pointer-events-none section-intro">
@@ -29,11 +37,11 @@ export function SectionHero() {
               rel="noreferrer"
             >
               <Star size={16} weight="fill" className="inline animate-flip" />
-              <AnimatedText text="1.4K+ stars on GitHub!" element="span" className="text-[16px] font-[600]" />
+              <AnimatedText text={starNotice} element="span" className="text-[16px] font-[600]" />
             </a>
           }
-          title="Build Rust-Based Smart Contracts"
-          description="Build, test, and deploy smart contracts with ink!"
+          title={title}
+          description={description}
           cta={
             <div className="flex flex-col gap-3 md:flex-row">
               <Link
@@ -41,15 +49,17 @@ export function SectionHero() {
                 className=" !transition-all duration-300 flex-1 lg:flex-none pointer-events-auto"
               >
                 <Button size="lg" className="w-full lg:w-auto">
-                  Start building
+                  <Translate id="home.hero.startBuilding">Start building</Translate>
                 </Button>
               </Link>
 
               <Link to="/tutorials" className="flex-1 pointer-events-auto lg:flex-none">
                 <Button variant="secondary" size="lg" className="!transition-all duration-300 w-full lg:w-auto">
-                  View tutorials
+                  <Translate id="home.hero.viewTutorials">View tutorials</Translate>
                 </Button>
               </Link>
+
+              <LocaleToggleButton className="flex-1 lg:flex-none" />
             </div>
           }
           media={

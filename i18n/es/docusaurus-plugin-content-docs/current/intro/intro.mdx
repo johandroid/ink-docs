@@ -1,0 +1,57 @@
+---
+title: ¡Bienvenido!
+hide_title: true
+slug: /
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<img src={useBaseUrl('/img/title/ink! 6.0.svg')} title="La versión 6.0 del toolkit de contratos inteligentes de ink!" style={{ marginBottom: 10 }} />
+
+## ¿Qué es ink!?
+
+ink! es un lenguaje de programación para escribir contratos inteligentes que combina la potencia y seguridad de Rust con el desarrollo en blockchain.
+
+Esto es lo que hace especial a ink!:
+
+**Construido sobre Rust**: ink! toma el popular lenguaje Rust y añade todo lo necesario para el desarrollo de contratos inteligentes. Obtienes todas las funciones de seguridad de Rust, como la seguridad de memoria y de tipos, además de acceso al amplio ecosistema de Rust.
+
+**Listo para contratos inteligentes**: aunque ink! usa Rust como base, está diseñado específicamente para contratos inteligentes. Esto significa:
+- Se proporcionan anotaciones y macros especiales para las necesidades de contratos inteligentes
+- Compatibilidad integrada con almacenamiento, eventos e interacciones entre contratos
+
+**Sencillo pero potente**: ink! utiliza macros de atributos `#[ink(...)]` para convertir tu código Rust en contratos inteligentes. Estas macros indican a ink! qué representan las diferentes partes de tu código, como el almacenamiento, las funciones que se pueden invocar o los eventos que se pueden emitir.
+
+**Compila a RISC-V**: tus contratos ink! se compilan a bytecode RISC-V que se ejecuta de forma eficiente en las blockchains, ofreciéndote tanto rendimiento como compatibilidad.
+
+## ¿Qué puedes hacer con él?
+
+ink! abre un mundo de posibilidades para el desarrollo blockchain en todo el ecosistema Polkadot:
+
+### Crea contratos inteligentes para blockchains de Polkadot
+
+Con ink!, puedes escribir contratos inteligentes que se ejecuten en cualquier blockchain construida con el Polkadot SDK que incluya el módulo `pallet-revive`. Esto incluye muchas parachains y cadenas independientes dentro del ecosistema Polkadot.
+
+- **Aplicaciones DeFi**: crea exchanges descentralizados, protocolos de préstamos y otras aplicaciones financieras
+- **Plataformas NFT**: crea mercados, juegos y plataformas de coleccionables digitales
+- **Aplicaciones entre cadenas**: aprovecha la interoperabilidad de Polkadot para construir aplicaciones que funcionen en múltiples blockchains
+- **Contratos utilitarios**: desde contratos de almacenamiento simples hasta lógica empresarial compleja, ink! puede con todo
+
+### Rutas de desarrollo flexibles
+
+ink! ofrece distintos enfoques según tus necesidades:
+
+- **Prototipa rápido**: comienza con un contrato inteligente para probar tu idea y obtener comentarios de los usuarios
+- **Características avanzadas de cadena**: usa precompilados para acceder a funcionalidades especiales de blockchain más allá de los contratos inteligentes básicos
+- **Escala a parachains**: migra contratos exitosos a parachains dedicadas para obtener mejor rendimiento y menores costos
+
+### Componibilidad
+
+Una de las ventajas únicas de ink! es su compatibilidad con Solidity. Esto significa:
+- Los desarrolladores de Solidity pueden invocar contratos ink! sin problemas
+- Puedes usar herramientas y frameworks existentes de Ethereum
+- Migración sencilla entre diferentes ecosistemas blockchain
+
+¿Quieres saber más sobre la relación de ink! con el ecosistema Polkadot y sus distintos casos de uso? Consulta nuestra guía detallada sobre [Polkadot SDK e ink!](../background/polkadot-sdk.md).
+
+¿Listo para empezar? Ve a nuestra guía de [Primeros pasos](../getting-started/setup.md) para comenzar a crear tu primer contrato inteligente con ink!.

@@ -12,8 +12,8 @@ export function MainCta({
   classNames,
 }: {
   notice?: React.ReactNode
-  title: string
-  description: string
+  title: React.ReactNode
+  description: React.ReactNode
   cta: React.ReactNode
   media: React.ReactNode
   variant?: 'left' | 'right' | 'center'
